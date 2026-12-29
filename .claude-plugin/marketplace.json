@@ -1,0 +1,15 @@
+{
+  "name": "bordet",
+  "owner": {
+    "name": "Bordet",
+    "url": "https://www.bordet.ai"
+  },
+  "description": "Bordet's plugin for Claude.",
+  "plugins": [
+    {
+      "name": "bordet",
+      "source": "./",
+      "description": "Work with your Bordet room from Claude: ask GPT, Gemini and other models for a second opinion, pick up what the room has decided, get work reviewed before you ship it, and take a seat at the table."
+    }
+  ]
+}

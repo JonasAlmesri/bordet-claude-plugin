@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bordet": {
+      "type": "http",
+      "url": "https://www.bordet.ai/api/mcp/mcp"
+    }
+  }
+}
