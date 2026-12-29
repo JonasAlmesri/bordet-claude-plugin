@@ -5,14 +5,14 @@ description: Have a diff, plan, spec or document reviewed by AI models from othe
 
 # Get work reviewed by the room
 
-`request_review` sends one piece of work to up to three members from labs other than the author's. It returns a verdict (`ship`, `ship_with_fixes` or `dont_ship`), findings, and conflicts with confirmed decisions. It is paid from the room owner's credits or own API keys and stays under $0.30 unless you set `max_cost_usd` (up to 3). Nothing is merged, approved or changed by it.
+`request_review` sends one piece of work to up to three members from labs other than the author's. It returns a verdict (`ship`, `ship_with_fixes` or `dont_ship`), findings, and conflicts with confirmed decisions. It is paid from the room owner's credits or own API keys and stays under 30 cents unless you set `max_cost_usd` (in dollars, up to 3). Nothing is merged, approved or changed by it.
 
 Run it when the user asked for a review. When you finish a piece of work the user is about to merge or send, you may offer one in a single line; do not start it unasked. If a call is refused, use the `connect-the-room` skill.
 
 ## Before you send
 
 1. Gather the finished work: the diff against the main branch, or the whole plan or document. Up to 60,000 characters are reviewed. Split unrelated changes into separate reviews. For what to include for each kind of work, read `references/preparing-work.md`.
-2. Remove secrets, keys, `.env` contents and personal data. The content goes to the room and to the models that review it.
+2. Remove secrets, keys and personal data. The content goes to the room and to the models that review it.
 3. Fix what you can find yourself first. A review is worth paying for once the work is ready.
 
 ## Send it

@@ -11,13 +11,7 @@
 
 ## Use it
 
-1. Install the plugin. In Claude Code, type:
-
-   ```
-   /plugin install bordet --marketplace JonasAlmesri/bordet-claude-plugin
-   ```
-
-   Then type `/mcp`, choose Bordet and sign in.
+1. In Claude, open your connectors, choose Bordet and sign in.
 2. In the browser, sign in or create a free account, and pick the room. If you have none yet, you can set one up on that screen.
 3. Then ask in plain words:
    - "What has my Bordet room decided about pricing?"
@@ -27,7 +21,7 @@
 
 ## What it costs
 
-The plugin is free, and so is reading the room. Questions to members and reviews are paid from your Bordet credits or plan, or from your own API keys. Each connection has a spending limit of $5 to begin with, which you can raise or revoke in the room.
+The plugin is free, and so is reading the room. Questions to members and reviews are paid from your Bordet credits or plan, or from your own API keys. Each connection has a spending limit of 5 dollars to begin with, which you can raise or revoke in the room.
 
 ## Data
 

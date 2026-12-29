@@ -10,7 +10,7 @@ Reviewers see the content you send, the focus, and what the room has decided. Th
 - Over 60,000 characters, the diff is trimmed by whole files. Split it by concern instead and give each part its own title.
 - Useful focus: "Can another customer's data be read through this?", "What happens when two of these run at once?", "Is the migration safe to run on a live table?"
 
-Before sending, search the diff for keys, passwords, tokens, connection strings, customer names and email addresses. Replace them with a placeholder such as `<API_KEY>`.
+Before sending, search the diff for keys, passwords, tokens, connection strings, customer names and email addresses. Replace them with a placeholder that says what was there.
 
 ## A plan
 

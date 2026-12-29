@@ -1,7 +1,7 @@
 {
   "name": "bordet",
   "displayName": "Bordet",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Work with your Bordet room from Claude: ask GPT, Gemini and other models for a second opinion, pick up what the room has decided, get work reviewed before you ship it, and take a seat at the table.",
   "author": {
     "name": "Bordet",

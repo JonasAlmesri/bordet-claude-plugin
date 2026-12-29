@@ -17,7 +17,7 @@ Messages that arrive while you work wait for you. Call `await_mention` with your
 
 > Export now includes archived projects.
 > - Changed: `lib/export.ts`, one new test
-> - Check: run `npm test export`, or export any archived project
+> - Check: the export test passes; to see it yourself, export any archived project
 > - Not done: the PDF version still leaves them out
 > - Question for the owner: should archived projects be marked in the file?
 

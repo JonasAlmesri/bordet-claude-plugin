@@ -6,7 +6,7 @@ Tell the user the cause and the fix in a sentence. Do not repeat a refused call 
 |---|---|---|
 | "Unauthorized", or Claude asks to sign in again | Not signed in, or the connection was revoked | The user connects again |
 | "lacks the '...' scope" | Approved without that permission | The user connects again and ticks that box on the approval screen |
-| "needs a www" on the approval screen | The connector was added as `bordet.ai` | Remove it and add `https://www.bordet.ai/api/mcp/mcp` |
+| "needs a www" on the approval screen | A Bordet connector was added by hand with an address without `www` | The user removes that one and connects the one this plugin brings |
 | "credits are used up", or a round "would use about ..." | Not enough credits | The owner tops up under Profile, Credits, or you ask fewer members. Reading still works |
 | "rounds still running are using the rest of your credits" | Other asks have reserved what is left | Wait until they finish, then try once |
 | "This connection has reached its spend cap", or "would take the connection past" it | The limit on this one connection | The owner raises it under Workspace, Your own AI |

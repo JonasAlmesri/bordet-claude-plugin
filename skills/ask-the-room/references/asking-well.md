@@ -20,7 +20,7 @@ Do not put your own preference in the question. Members tend to agree with a vie
 
 **Vague:** "Thoughts on this pricing?"
 
-**Better:** "We plan $6 a month after a 14-day trial, with no free tier. Our two closest competitors charge $5 and $9 and both have a free tier. Name the biggest risk in this price for the first 100 customers, and the cheapest way to test it in two weeks."
+**Better:** "We plan 6 dollars a month after a 14-day trial, with no free tier. Our two closest competitors charge 5 and 9 dollars and both have a free tier. Name the biggest risk in this price for the first 100 customers, and the cheapest way to test it in two weeks."
 
 ## One member or several
 
